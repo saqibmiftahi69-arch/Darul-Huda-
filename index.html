@@ -1,0 +1,106 @@
+ html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><title>Darul Huda Education Academy</title><style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#eef2f3;
+}
+
+.header{
+background:#0b6b43;
+color:white;
+padding:18px;
+text-align:center;
+font-size:22px;
+}
+
+.menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:8px;
+padding:10px;
+}
+
+.menu button{
+padding:10px 14px;
+border:none;
+background:#0b6b43;
+color:white;
+border-radius:6px;
+}
+
+.section{
+display:none;
+padding:15px;
+}
+
+.dashboard{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+.box{
+background:#0b6b43;
+color:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+font-size:18px;
+}
+
+.card{
+background:white;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+input{
+padding:10px;
+width:90%;
+margin:5px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+</style></head><body><div class="header">
+Darul Huda Education Academy
+</div><div class="menu"><button onclick="show('home')">Dashboard</button>
+<button onclick="show('login')">Admin</button>
+<button onclick="show('students')">Students</button>
+<button onclick="show('quranPage')">Quran</button>
+<button onclick="show('tools')">Islamic Tools</button>
+
+</div><div id="home" class="section"><div class="dashboard"><div class="box">
+Students<br>
+<span id="totalStudents">0</span>
+</div><div class="box">
+Fees<br>
+<span id="totalFees">₹0</span>
+</div></div></div><div id="login" class="section"><h3>Admin Login</h3><input id="user" placeholder="Username">
+<input id="pass" placeholder="Password"><br><button onclick="adminLogin()">Login</button>
+
+</div><div id="admin" class="section"><h3>Add Student</h3><input id="name" placeholder="Student Name">
+<input id="fee" placeholder="Fees"><br><button onclick="addStudent()">Add Student</button>
+
+<h3>Students</h3><div id="adminStudentList"></div><h3>Announcement</h3><input id="announce" placeholder="Write announcement"><button onclick="postAnnouncement()">Post</button>
+
+<div class="card" id="announceBox"></div></div><div id="students" class="section"><h3>Students List</h3><div id="studentList"></div></div><div id="quranPage" class="section"><h3>Quran 15 Line</h3><img id="quran"
+src="https://quran.ksu.edu.sa/png_big/1.png"
+width="95%">
+
+<br><br>
+
+<button onclick="prevPage()">Previous</button>
+<button onclick="nextPage()">Next</button>
+
+</div><div id="tools" class="section"><div class="card"><a href="https://qiblafinder.withgoogle.com" target="_blank">
+<button>Qibla Direction</button>
+</a><br><br>
+
+<a href="https://www.islamicfinder.org/prayer-times" target="_blank">
+<button>Namaz Timing</button>
+</a></div></div><script src="script.js"></script></body></html>
